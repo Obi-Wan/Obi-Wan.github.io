@@ -27,6 +27,13 @@ classes: wide
 ul {font-style: normal}
 </style>
 
+2026
+: <ul>
+    <li>
+      <i>ANR JCJC grant</i> (AAPG 2026) for the project <a href="https://anr.fr/Projet-ANR-26-CE42-3878">GHOST-FX</a>: "<i>X-ray Fluorescence Ghost Tomography for Dose-Sensitive Nano-Imaging</i>".
+    </li>
+  </ul>
+
 2020
 : <ul>
     <li><i>Cover story</i> of the December 2020 issue of "Journal of Imaging" (MDPI), for the article: <a href="/publications/#J11">[J11]</a>.</li>
