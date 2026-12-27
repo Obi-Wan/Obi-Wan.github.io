@@ -8,3 +8,25 @@
     font-size: 18px; /* 16 is the default, but it gets larger for certain screen sizes */
   }
 }
+
+/* Collapsible sections: <details><summary>…</summary>…</details> */
+.page__content details {
+  margin: 0 0 1.3em;
+  padding: 0.6em 1em;
+  border: 1px solid $border-color;
+  border-radius: $border-radius;
+
+  summary {
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+
+  &[open] summary {
+    margin-bottom: 0.6em;
+  }
+
+  > :last-child {
+    margin-bottom: 0.4em;
+  }
+}

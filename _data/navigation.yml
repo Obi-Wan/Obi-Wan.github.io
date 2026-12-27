@@ -22,3 +22,15 @@ posts:
     url: /posts/by_category/
   - title: "Posts by Tag"
     url: /posts/by_tag/
+
+ghost_imaging:
+  - title: "Ghost Imaging"
+    children:
+      - title: "Overview"
+        url: /ghost_imaging/
+      - title: "XRF Ghost Imaging"
+        url: /ghost_imaging/xrf-gi/
+      - title: "XRF Ghost Tomography"
+        url: /ghost_imaging/xrf-gt/
+      - title: "Noise2Ghost"
+        url: /ghost_imaging/noise2ghost/
