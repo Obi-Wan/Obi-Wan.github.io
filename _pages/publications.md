@@ -10,6 +10,20 @@ toc_label: "Publication categories:"
 
 ## International peer reviewed journals
 
+**2026**
+* <a name="J21">[J21]</a> A. Ben-Yehuda, A. Rack, S. Shwartz, and **N. Viganò**, “Direct volumetric reconstruction for highly compressive X-ray fluorescence ghost tomography,” Optica, vol. 13, no. 9, pp. 1903–1908, Sep. 2026.
+[https://doi.org/10.1364/OPTICA.601674](https://doi.org/10.1364/OPTICA.601674)  
+*An overview of the technique can be found [here](../ghost_imaging/xrf-gt/).*
+* <a name="J20">[J20]</a> E. Levinson, R. H. Shukrun, **N. Viganò**, and S. Shwartz, “Human-organ-scale x-ray fluorescence ghost imaging for radioisotope-free diagnostics,” Sci. Rep., vol. 16, no. 1, p. 32742, Jul. 2026.
+[https://doi.org/10.1038/s41598-026-62593-1](https://doi.org/10.1038/s41598-026-62593-1)
+* <a name="J19">[J19]</a> M. Manni, D. Karpov, K. J. Batenburg, S. Shwartz, and **N. Viganò**, “Noise2Ghost: self-supervised deep convolutional reconstruction for ghost imaging,” Opt. Express, vol. 34, no. 13, pp. 24787–24804, Jun. 2026.
+[https://doi.org/10.1364/OE.596142](https://doi.org/10.1364/OE.596142)  
+*An overview of the method can be found [here](../ghost_imaging/noise2ghost/).*
+* <a name="J18">[J18]</a> A. Louiset, D. Förster, V. Jourdain, S. Tahir, **N. Viganò**, J.-L. Rouviere, C. Bichara, and H. Okuno, “Advanced structural characterization of single-walled carbon nanotubes with 4D-STEM,” J. Phys. Mater., vol. 9, no. 3, p. 035003, Jun. 2026.
+[https://doi.org/10.1088/2515-7639/ae6e71](https://doi.org/10.1088/2515-7639/ae6e71)
+* <a name="J17">[J17]</a> R. Shishkov, A. Laugros, **N. Viganò**, S. Bohic, D. Karpov, and P. Cloetens, “Self-Supervised Deep-Learning Denoising for X-ray Fluorescence Microscopy with Multi-Element Detectors,” Anal. Chem., vol. 98, no. 11, pp. 8070–8080, Jan. 2026.
+[https://doi.org/10.1021/acs.analchem.5c05552](https://doi.org/10.1021/acs.analchem.5c05552)
+
 **2024**
 * <a name="J16">[J16]</a> P. Harrison, S. M. Das, W. Goncalves, A. da Silva, X. Chen, **N. Viganò**, C. H. Liebscher, W. Ludwig, X. Zhou, and E. F. Rauch, “Determination of five-parameter grain boundary characteristics in nanocrystalline Ni-W by scanning precession electron diffraction tomography,” Ultramicroscopy, vol. 267, p. 114038, Dec. 2024. [https://doi.org/10.1016/j.ultramic.2024.114038](https://doi.org/10.1016/j.ultramic.2024.114038)
 
@@ -68,7 +82,17 @@ toc_label: "Publication categories:"
 
 ## Conference Proceedings
 
+**2026**
+* <a name="C12">[C12]</a> **N. Viganò**, D. Karpov, K. J. Batenburg, and S. Shwartz, “Self-Supervised Deep Convolutional Reconstruction for Low-Light X-Ray Fluorescence Ghost Imaging,” in 2026 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), pp. 21942–21946, May 2026.
+[https://doi.org/10.1109/ICASSP55912.2026.11464923](https://doi.org/10.1109/ICASSP55912.2026.11464923)
+
+**2024**
+* <a name="C11">[C11]</a> M. Manni, A. Ben-Yehuda, Y. Klein, B. Lukic, A. Kingston, A. Rack, S. Shwartz, and **N. Viganò**, “Synchrotron-based X-ray Fluorescence Ghost Imaging,” in CLEO 2024, p. JTh2A.148, 2024.
+[https://doi.org/10.1364/CLEO_AT.2024.JTh2A.148](https://doi.org/10.1364/CLEO_AT.2024.JTh2A.148)
+
 **2022**
+* <a name="C10">[C10]</a> H. Payno, P. Paleo, C. Nemoz, P. Cloetens, M. di Michiel, A. Rack, P. Tafforeau, V. A. Solé, and **N. Viganò**, “Overcoming the data processing challenges of unifying tomography techniques at ESRF,” J. Phys. Conf. Ser., vol. 2380, no. 1, p. 012106, Dec. 2022.
+[https://doi.org/10.1088/1742-6596/2380/1/012106](https://doi.org/10.1088/1742-6596/2380/1/012106)
 * <a name="C9">[C9]</a> P. Resende, **N. Viganò**, D. Bardel, J. Réthoré, and W. Ludwig, “Advanced time-resolved characterization of Stress Assisted Grain Boundary Oxidation of 718 Ni superalloy,” IOP Conference Series: Materials Science and Engineering, vol. 1249, no. 1, pp. 012046, Jul. 2022.
 [http://doi.org/10.1088/1757-899X/1249/1/012046](http://doi.org/10.1088/1757-899X/1249/1/012046)
 * <a name="C8">[C8]</a> Z. Liu, **N. Viganò**, and W. Ludwig, “Challenges related to tomographic reconstruction of 3D intragranular orientation fields in the presence of orientation relationships,” IOP Conference Series: Materials Science and Engineering, vol. 1249, no. 1, pp. 012030, Jul. 2022.
