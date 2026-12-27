@@ -53,13 +53,13 @@ toc_label: "Publication categories:"
 
 **2019**
 * <a name="J8">[J8]</a> **N. Viganò**, P. M. Gil, C. Herzog, O. de la Rochefoucauld, R. van Liere, and K. J. Batenburg, “Advanced light-field refocusing through tomographic modeling of the photographed scene,” Opt. Express, vol. 27, no. 6, p. 7834, Mar. 2019.
-[https://doi.org/10.1364/OE.26.022574](https://doi.org/10.1364/OE.26.022574)
+[https://doi.org/10.1364/OE.27.007834](https://doi.org/10.1364/OE.27.007834)
 
 **2018**
 * <a name="J7">[J7]</a> Z. Zhong, W. J. Palenstijn, **N. Viganò**, and K. J. Batenburg, “Numerical methods for low-dose EDS tomography,” Ultramicroscopy, vol. 194, no. June, pp. 133–142, Nov. 2018.
-[https://doi.org/10.1107/S1600576716002302](https://doi.org/10.1107/S1600576716002302)
+[https://doi.org/10.1016/j.ultramic.2018.08.003](https://doi.org/10.1016/j.ultramic.2018.08.003)
 * <a name="J6">[J6]</a> **N. Viganò**, H. Der Sarkissian, C. Herzog, O. de la Rochefoucauld, R. van Liere, and K. J. Batenburg, “Tomographic approach for the quantitative scene reconstruction from light field images,” Opt. Express, vol. 26, no. 18, p. 22574, Sep. 2018.
-[https://doi.org/10.1364/OE.27.007834](https://doi.org/10.1364/OE.27.007834)
+[https://doi.org/10.1364/OE.26.022574](https://doi.org/10.1364/OE.26.022574)
 
 **2017**
 * <a name="J5">[J5]</a> **N. Viganò**, and V. A. Solé, “Physically corrected forward operators for induced emission tomography: a simulation study,” Meas. Sci. Technol., no. Advanced X-Ray Tomography, pp. 1–26, Nov. 2017.
