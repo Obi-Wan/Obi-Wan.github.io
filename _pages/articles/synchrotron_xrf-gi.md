@@ -2,6 +2,9 @@
 title: "Synchrotron-based X-ray Fluorescence Ghost Imaging"
 permalink: /ghost_imaging/xrf-gi/
 layout: single
+author_profile: false
+sidebar:
+  nav: "ghost_imaging"
 
 classes: wide
 tags: [ghost-imaging, x-ray fluorescence, XRF-GI]

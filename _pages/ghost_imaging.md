@@ -2,6 +2,9 @@
 title: "Ghost Imaging"
 permalink: /ghost_imaging/
 layout: single
+author_profile: false
+sidebar:
+  nav: "ghost_imaging"
 
 classes: wide
 toc: true
@@ -70,4 +73,36 @@ Thanks to the inherent compressibility of natural images, it is possible to acqu
 fewer realizations than the number of pixels in the reconstructed image,
 leading to reduced dose deposition, which is not possible with PB scans.
 
-For more information, please visit the dedicated page on the subject: [Synchrotron-based X-ray Fluorescence Ghost Imaging](xrf-gi/).
+[Read more: XRF Ghost Imaging](/ghost_imaging/xrf-gi/){: .btn .btn--info}
+
+## Ghost tomography: from 2D to 3D
+
+XRF tomography usually repeats a full pencil-beam scan at every rotation angle, which quickly leads to prohibitively long acquisitions.
+In <a href="/publications/#J21">[J21]</a>, we replace each of these scans with a small number of structured illuminations, and we reconstruct the 3D elemental distribution directly from all the angles at once.
+For a volume of 2.8 million voxels, this required 43 times fewer measurements than an equivalent raster scan.
+
+<details markdown="1">
+<summary>Why reconstruct the volume directly?</summary>
+
+The alternative is a two-step approach: first reconstruct one ghost image per angle, and then compute a standard tomographic reconstruction.
+The volume is typically much sparser than its projections, so solving for it directly tolerates fewer measurements, and avoids the artifacts of the intermediate images.
+
+</details>
+
+[Read more: XRF Ghost Tomography](/ghost_imaging/xrf-gt/){: .btn .btn--info}
+
+## Noise2Ghost: reconstructing noisy data
+
+Fast and low-dose acquisitions are noisy, and the clean reference images needed to train a neural network are rarely available for dose-sensitive samples.
+Noise2Ghost <a href="/publications/#J19">[J19]</a> is a self-supervised deep-learning reconstruction method, which learns to remove the noise from the acquired data alone.
+
+<details markdown="1">
+<summary>How does it learn without clean images?</summary>
+
+The acquired realizations are split into subsets, and each subset gives its own noisy reconstruction.
+A neural network then learns to turn each of these reconstructions into an image that fits the measurements of the *other* subsets.
+The noise differs between subsets, so the network can only learn what they have in common: the sample.
+
+</details>
+
+[Read more: Noise2Ghost](/ghost_imaging/noise2ghost/){: .btn .btn--info}
